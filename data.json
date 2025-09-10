@@ -1,0 +1,136 @@
+{
+  "fakeEmployeeData": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "position": "Software Engineer",
+      "salary": 75000,
+      "city": "New York",
+      "email": "john.doe@example.com",
+      "phone": "555-1234",
+      "department": "Engineering",
+      "joinDate": "2020-05-15",
+      "img": "/avatar-img.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "position": "Product Manager",
+      "salary": 95000,
+      "city": "San Francisco",
+      "email": "jane.smith@example.com",
+      "phone": "555-5678",
+      "department": "Product",
+      "joinDate": "2019-08-22",
+        "img": "/images2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Robert Johnson",
+      "position": "UX Designer",
+      "salary": 85000,
+      "city": "Chicago",
+      "email": "robert.j@example.com",
+      "phone": "555-9012",
+      "department": "Design",
+      "joinDate": "2021-01-10",
+        "img": "/images3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Sarah Williams",
+      "position": "Data Analyst",
+      "salary": 70000,
+      "city": "Boston",
+      "email": "sarah.w@example.com",
+      "phone": "555-3456",
+      "department": "Analytics",
+      "joinDate": "2020-11-05",
+        "img": "/images4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Michael Brown",
+      "position": "Marketing Specialist",
+      "salary": 65000,
+      "city": "Los Angeles",
+      "email": "michael.b@example.com",
+      "phone": "555-7890",
+      "department": "Marketing",
+      "joinDate": "2022-03-18",
+      "img": "/images7.jpeg"
+    },
+    {
+      "id": 6,
+      "name": "Emily Davis",
+      "position": "HR Manager",
+      "salary": 80000,
+      "city": "Seattle",
+      "email": "emily.d@example.com",
+      "phone": "555-2345",
+      "department": "HR",
+      "joinDate": "2018-07-30",
+       "img": "/images8.jpg"
+    },
+    {
+      "id": 7,
+      "name": "David Wilson",
+      "position": "Sales Executive",
+      "salary": 90000,
+      "city": "Austin",
+      "email": "david.w@example.com",
+      "phone": "555-6789",
+      "department": "Sales",
+      "joinDate": "2019-05-25",
+       "img": "/img4.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Lisa Miller",
+      "position": "QA Engineer",
+      "salary": 72000,
+      "city": "Denver",
+      "email": "lisa.m@example.com",
+      "phone": "555-0123",
+      "department": "Engineering",
+      "joinDate": "2021-09-12",
+       "img": "/img5.jpg"
+    },
+    {
+      "id": 9,
+      "name": "James Taylor",
+      "position": "DevOps Engineer",
+      "salary": 88000,
+      "city": "Atlanta",
+      "email": "james.t@example.com",
+      "phone": "555-4567",
+      "department": "Engineering",
+      "joinDate": "2020-02-28",
+       "img": "/29chennai-gill.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Amy Anderson",
+      "position": "Content Writer",
+      "salary": 60000,
+      "city": "Portland",
+      "email": "amy.a@example.com",
+      "phone": "555-8901",
+      "department": "Marketing",
+      "joinDate": "2022-06-05",
+       "img": "/avatar-img.jpg"
+    }
+  ],
+  "cityCoordinates": {
+    "New York": { "lat": 40.7128, "lng": -74.006 },
+    "San Francisco": { "lat": 37.7749, "lng": -122.4194 },
+    "Chicago": { "lat": 41.8781, "lng": -87.6298 },
+    "Boston": { "lat": 42.3601, "lng": -71.0589 },
+    "Los Angeles": { "lat": 34.0522, "lng": -118.2437 },
+    "Seattle": { "lat": 47.6062, "lng": -122.3321 },
+    "Austin": { "lat": 30.2672, "lng": -97.7431 },
+    "Denver": { "lat": 39.7392, "lng": -104.9903 },
+    "Atlanta": { "lat": 33.749, "lng": -84.388 },
+    "Portland": { "lat": 45.5152, "lng": -122.6784 }
+  }
+}
